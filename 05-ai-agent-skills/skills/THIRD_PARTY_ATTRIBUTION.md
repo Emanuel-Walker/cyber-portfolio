@@ -37,3 +37,7 @@ When copying actual source or substantial licensed text:
 2. note the upstream project
 3. mark modifications
 4. do not imply endorsement
+
+## Licensing note
+
+The original work in this repository is all rights reserved and view only. See the root LICENSE file. The upstream projects named above keep their own licenses, and nothing here changes them.
