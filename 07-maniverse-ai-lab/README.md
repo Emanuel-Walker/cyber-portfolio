@@ -17,6 +17,8 @@ On Nov 26, 2026, I had the AI helpers review the lab for security problems. I ma
 
 *This is what I see when I log in to the server's command line over SSH, a secure remote login.*
 
+The banner has a LABS row under the crew roster. It lists AWS, Azure, RedTeam and ESP32/3D. One status pill shows whether the lab hub is up. That pill comes from a live check on the server. It is not hardcoded. The names are a directory of labs, so a green pill does not mean every lab is running on its own. The Azure piece is still a plan.
+
 ![Agent Room chat after the security fixes](assets/02-agent-room-roster.png)
 
 *This is the Agent Room, the private chat where my AI helpers check in and wait for my go-ahead.*
