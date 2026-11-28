@@ -39,11 +39,11 @@ Supporting Markdown remains only when it is part of the project itself, such as 
 | **6. Detection-as-Code** | Test security rules like software before shipping them | [README](06-detection-as-code/README.md) |
 | **7. LLM Triage Hardening** | Treat attacker-controlled text as an AI trust boundary | [README](07-llm-triage-hardened/README.md) |
 | **8. Crown Jewel Triage** | Prioritize alerts by business impact, not severity alone | [README](08-crown-jewel-triage/README.md) |
-| **9. AWS Identity IR Lab** | Reproduce identity-focused cloud detections in a disposable lab | [README](09-identity-cloud-ir/README.md) |
+| **9. AWS Identity IR Lab** | An older disposable AWS lab for identity detections. My current cloud learning is Azure, in Project 1 | [README](09-identity-cloud-ir/README.md) |
 
 ## Start here: the Maniverse AI Lab
 
-If you read one project, read [Project 1](01-maniverse-ai-lab/README.md). It is my live home lab. It has screenshots, a plain-English tour and a list of the skills I used. The live code stays private. The Azure cloud part at the end is a plan, and it is labeled that way.
+If you read one project, read [Project 1](01-maniverse-ai-lab/README.md). It is my live home lab. It has screenshots, a plain-English tour and a list of the skills I used. The live code stays private. The Azure Sentinel lab at the end is learning in progress. It is not a finished build.
 
 ## If you are a recruiter
 

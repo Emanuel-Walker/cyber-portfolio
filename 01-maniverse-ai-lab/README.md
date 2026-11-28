@@ -3,7 +3,7 @@
 **Emanuel Walker, AI cybersecurity builder**
 Homelab · AI Security · Linux Hardening · Zero Trust
 
-> **Status.** The home lab is built and running. The Azure cloud piece near the end is planned. It is not built yet.
+> **Status.** The home lab is built and running. The Azure Sentinel lab at the end is learning in progress. It is not built yet.
 
 ## The short version
 
@@ -184,11 +184,13 @@ The cause was one line in the server's service settings, `PrivateTmp=yes`. That 
 | Sandboxing and secure secrets handling | HTML, CSS and JavaScript web app |
 | Threat modeling and security reviews | Git and GitHub |
 
-## Next step: a cloud security lab on Azure (planned)
+## Next step: a cloud security lab on Azure (learning in progress)
 
-**Status: planned. Nothing here is built yet, and I claim no results.** I'm studying for the Microsoft AZ-900 Azure Fundamentals exam, and this lab is how I plan to practice what I learn.
+**Status: learning in progress. The lab is not built yet, and I claim no results.**
 
-The goal is to connect Maniverse to Microsoft's cloud, run safe practice attacks against my own server and catch each one with an alert.
+I'm studying for the Microsoft AZ-900 Azure Fundamentals exam. I have an Azure for Students account through WGU, and I use the Azure command line on my Windows PC. This lab is how I plan to practice what I learn.
+
+The goal is to connect Maniverse to Microsoft Azure, send security logs to Microsoft Sentinel, run safe practice attacks against my own server, and catch each one with an alert.
 
 ![Planned Azure cloud lab, not built yet](assets/14-azure-plan.png)
 
@@ -200,12 +202,12 @@ The goal is to connect Maniverse to Microsoft's cloud, run safe practice attacks
 4. **KQL.** This is Sentinel's query language. I plan to write 6 alert rules, one for each practice attack, and map them to MITRE ATT&CK.
 5. **Auto response.** I plan to build one automation that sends my phone a message when an incident opens. It will only read. It won't change anything on the server.
 
-There is one honest trade-off. A cloud link makes my Azure account part of the server's security, so I plan to turn on MFA and use a separate low-privilege lab account first. I plan to use free trials and credits only, then delete the whole lab at the end. When it is done, I will add real screenshots here and report how many of the 6 attacks the alerts caught.
+There is one honest trade-off. A cloud link makes my Azure account part of the server's security, so I plan to turn on MFA and use a separate low-privilege lab account first. I plan to stay inside the student credits and free amounts, then delete the whole lab at the end. When it is built, I will add real screenshots here and report how many of the 6 attacks the alerts caught.
 
 ## What this proves and what it doesn't
 
 - **What it proves.** I can design, build, lock down, review and test a home AI lab, and explain the trade-offs. I build with AI coding helpers. I set the goals, review the work and test it before I trust it.
-- **What it doesn't prove.** It isn't a large company system, a formal penetration test or a cloud setup. A lab result is not a guarantee for a real business.
+- **What it doesn't prove.** It isn't a large company system, a formal penetration test or a finished cloud lab. A lab result is not a guarantee for a real business.
 - **Public version.** The live lab stays private. The screenshots here come from the real system with sensitive details blacked out.
 
 ## About me

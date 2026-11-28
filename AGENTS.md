@@ -74,7 +74,7 @@ The public Second Brain is:
 - ADHD-friendly usage rules
 - companion-memory patterns
 
-Project 1 is a write-up only. Its Azure section is planned and must stay labeled as planned until real screenshots exist. Never add results, counts or screenshots for work that has not been done. The write-up also leaves out the voice robot because it is not built.
+Project 1 is a write-up only. Its Azure Sentinel section is learning in progress, not a finished build, and must stay labeled that way until real screenshots exist. Never add results, counts or screenshots for work that has not been done. Do not name an exam date in the public write-up. It is fine to say he is studying for AZ-900. The write-up also leaves out the voice robot because it is not built. Do not rewrite the AWS identity lab as Azure. That project is AWS code, and the current cloud path is the Azure lab in Project 1.
 
 Neuply and Pip are write-ups only. Do not publish their source code here unless the owner says so. Do not claim a real iPhone test, App Store release, real users or live AI features until they exist.
 
