@@ -1,5 +1,7 @@
 # Cyber Portfolio
 
+[![Built by @learnfrommanny](https://img.shields.io/badge/Built%20by-%40learnfrommanny-0b1f33)](https://github.com/Emanuel-Walker)
+
 > **All rights reserved, view only.** This repository is public so you can read it. Nothing here is licensed for copying, reuse, or redistribution. Any clone, download, or install steps describe how Manny runs it, and they do not grant you rights. See [LICENSE](https://github.com/Emanuel-Walker/cyber-portfolio/blob/main/LICENSE).
 
 **Emanuel Walker, AI cybersecurity builder**  
@@ -123,5 +125,7 @@ A lab result is not a production guarantee.
 ## License
 
 All rights reserved, view only. See [LICENSE](LICENSE).
+
+Copies, forks and derivatives must keep [NOTICE](NOTICE) and credit [@learnfrommanny](https://github.com/Emanuel-Walker).
 
 Third-party material keeps its own license. Earlier versions released under the MIT license remain under that license.

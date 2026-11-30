@@ -20,6 +20,7 @@ What CloudTrail sees:
 Detection: cross_tenant_session_anomaly.yml / .py
 """
 
+import importlib.util
 import sys
 import boto3
 from botocore.config import Config
@@ -69,5 +70,26 @@ def main() -> int:
     return 0
 
 
+def _show_learnfrommanny_credit() -> None:
+    try:
+        start = Path(__file__).resolve().parent
+        for parent in (start, *start.parents):
+            candidate = parent / "learnfrommanny_credit.py"
+            if not candidate.is_file():
+                continue
+            spec = importlib.util.spec_from_file_location(
+                "learnfrommanny_credit", candidate
+            )
+            if spec is None or spec.loader is None:
+                return
+            module = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(module)
+            module.show_credit()
+            return
+    except Exception:
+        return
+
+
 if __name__ == "__main__":
+    _show_learnfrommanny_credit()
     sys.exit(main())
