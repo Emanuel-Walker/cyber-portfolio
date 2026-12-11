@@ -1,7 +1,7 @@
 # ADS: Suspicious PowerShell In-Memory Download Cradle
 
 **Rule ID:** 7f3a1c2e-5b4d-4e8f-9a1b-2c3d4e5f6a7b
-**Owner:** Emanuel Walker
+**Owner:** Manny Walker
 **Last reviewed:** 2026-09-14
 **Status:** experimental
 

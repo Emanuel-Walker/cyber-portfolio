@@ -1,7 +1,7 @@
 # ADS: Suspicious LSASS Process Access for Credential Dumping
 
 **Rule ID:** 2e8b4d1a-9c7f-4b3e-8a2d-1f5e6c7d8b9a
-**Owner:** Emanuel Walker
+**Owner:** Manny Walker
 **Last reviewed:** 2026-09-15
 **Status:** experimental
 

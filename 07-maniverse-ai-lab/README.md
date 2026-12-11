@@ -172,7 +172,7 @@ The cause was one line in the server's service settings, `PrivateTmp=yes`. That 
 
 ## Next step: a cloud security lab on Azure (planned)
 
-**Status: planned. Nothing here is built yet, and I claim no results.** I'm studying for the Microsoft AZ-900 Azure Fundamentals exam, and this lab is how I plan to practice what I learn.
+**Status: planned. Nothing here is built yet, and I claim no results.**
 
 The goal is to connect Maniverse to Microsoft's cloud, run safe practice attacks against my own server and catch each one with an alert.
 
@@ -196,4 +196,4 @@ There is one honest trade-off. A cloud link makes my Azure account part of the s
 
 ## About me
 
-M.S. Cybersecurity and Information Assurance. CompTIA Security+, CySA+ and SecurityX (CASP+).
+M.S. Cybersecurity and Information Assurance. Sec+, CySA+, SecX+ (CASP+).

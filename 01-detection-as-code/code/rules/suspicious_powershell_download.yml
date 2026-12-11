@@ -5,7 +5,7 @@ description: Detects PowerShell command lines consistent with in-memory download
 references:
   - https://attack.mitre.org/techniques/T1059/001/
   - https://attack.mitre.org/techniques/T1105/
-author: Emanuel Walker
+author: Manny Walker
 date: 2026/09/14
 tags:
   - attack.execution

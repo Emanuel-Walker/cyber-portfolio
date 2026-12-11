@@ -7,11 +7,9 @@
 **AI cybersecurity builder**
 Cybersecurity · AI Security · Detection Engineering · Home Lab · Cloud Security (in progress)
 
-[Interactive portfolio](https://emanuel-walker-cyber.walkwithemanuel.chatgpt.site)
-
 ## What this is
 
-This repository shows seven projects. Six of them include the code, templates, or sample results in the folders below. Project 7 is a write-up of a live home lab. Its code stays private. The Azure section in that write-up is a plan. It is not built.
+Six finished projects plus one lab write-up. The six finished projects include the code, templates, or sample results in the folders below. The lab write-up is a live home lab. Its code stays private. The Azure section in that write-up is a plan. It is not built.
 
 Each project has one front door:
 
@@ -45,8 +43,6 @@ Supporting files stay in the project when they are part of the work. A detection
 
 [Project 7](07-maniverse-ai-lab/README.md) is the live lab. It has screenshots and a plain-English tour. The Azure piece at the end stays labeled as a plan.
 
-The site linked above shows projects 1 to 6.
-
 For a technical sample, read [Crown Jewel Triage](03-crown-jewel-triage/README.md) or [Detection-as-Code](01-detection-as-code/README.md). Start with the opening, the diagram, and the limits.
 
 ## Scope
@@ -63,9 +59,7 @@ A lab result is not a production guarantee.
 
 - AI cybersecurity builder
 - M.S. Cybersecurity and Information Assurance
-- CompTIA Security+
-- CompTIA CySA+
-- CompTIA SecurityX (CASP+)
+- Sec+, CySA+, SecX+ (CASP+)
 - Author of *UNSHAKEN: Finding God's Strength When Life Trembles*
 
 ## License
