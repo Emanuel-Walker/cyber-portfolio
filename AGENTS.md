@@ -34,7 +34,7 @@ website/
 Every project should answer:
 
 1. What problem does this solve?
-2. What did Emanuel build?
+2. What did Manny Walker build?
 3. What can a reader run right now?
 4. What should happen when it works?
 5. What does the project not prove?
