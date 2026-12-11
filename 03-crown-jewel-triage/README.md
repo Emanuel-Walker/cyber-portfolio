@@ -1,18 +1,18 @@
 # Crown Jewel Triage
 
-A SIEM severity label does not tell an analyst how much the threatened asset matters to the business.
+All rights reserved. This page describes work that is already in the folder. See the repository [LICENSE](../LICENSE).
 
-This project adds asset context before prioritization.
+A severity label does not say how much the threatened asset matters. This project scores the asset first. It then ranks alerts and points each one at a tier playbook.
 
 ```mermaid
 flowchart LR
     A[Alert] --> C[Priority engine]
     B[Asset inventory] --> C
     C --> D[Priority score]
-    D --> E[Tier-specific playbook]
+    D --> E[Tier playbook]
 ```
 
-The model scores four visible factors:
+The asset score uses four factors.
 
 - business impact
 - data sensitivity
@@ -21,471 +21,57 @@ The model scores four visible factors:
 
 **Skills shown:** SOC strategy, risk prioritization, Python, playbooks, business context.
 
-## Resume starter
+## What was built
 
-> Designed an asset-centered alert prioritization model that ranks security events by business impact and routes them to tier-specific response playbooks.
+The scoring model is YAML plus two Python programs.
 
-Adapt it after you run the scorer and can explain the model.
+- `code/models/scoring_rubric.yaml` defines the four factors. Each factor is scored from 1 to 5. The sum maps to a tier.
+- `code/models/key_asset_schema.yaml` describes an asset record.
+- `code/example_asset_inventory.yaml` is a synthetic inventory.
+- `code/example_alerts.jsonl` is a synthetic alert set.
+- `code/crown_jewel_scorer.py` looks up the asset, recomputes the tier from the four scores, and ranks alerts.
+- `code/run_prioritization.py` writes a queue with playbook links.
 
+Priority in the sample queue is `severity_base` times `tier_multiplier`. The notes in the sample say that directly.
 
----
+Six playbooks live in `playbooks/`. `playbooks/00-tier-definitions.md` names the tiers and the response times they use.
 
-# Build it from zero
+| Tier | Name | Response time in the tier file |
+|---|---|---|
+| 1 | Crown jewels | 15 minutes to detect, 2 hours to recover |
+| 2 | High-trust identity | 15 minutes to detect, 2 hours to recover |
+| 3 | Build and deploy | 30 minutes to detect, 4 hours to recover |
+| 4 | SaaS data paths | 1 hour to detect, 8 hours to recover |
+| 5 | Lateral stepping stones | 1 hour to detect, 8 hours to recover |
+| 6 | Noise | 4 hour batch, 24 hours to recover |
 
-## What you will learn
+`dashboards/grafana_crown_jewel_dashboard.json` is a Grafana dashboard definition titled "Crown Jewel Triage - SOC Prioritization". It has five panels, all grouped by tier: SLA conformance, MTTD, MTTR, queue depth, and false-positive rate. `dashboards/panel_definitions.md` explains those panels. The file is a definition. It is not a connected live board.
 
-Most alert queues start with:
+Diagrams: `diagrams/asset_tier_pyramid.drawio` and `diagrams/triage_flow.drawio`.
 
-```text
-How severe is the alert?
-```
+## How it works
 
-This project adds:
+The scorer does not trust a hand-set tier on the asset. It adds the four factor scores and maps that sum to a tier on every run. It then multiplies the alert severity base by the tier multiplier. Higher priority is more urgent. The queue lists a playbook for that tier.
 
-```text
-What asset does the alert threaten?
-```
+The playbook answers a different question from the score. The score says how important the asset is. The playbook says what an analyst does next.
 
-By the end, you will:
+## Evidence in the repo
 
-- install Python
-- download the project
-- score a synthetic asset inventory
-- prioritize six sample alerts
-- generate a human-readable analyst queue
-- inspect the four scoring factors
-- change an asset's business impact
-- watch alert priority change
+`examples/queue.sample.md` is a generated sample queue of six alerts. The order is the evidence.
 
-You do not need Git.
+1. Priority 40.0. Tier 1. A medium alert, `non_interactive_logon_anomaly`, on `prod-payment-settlement-01`.
+2. Priority 24.0. Tier 2. A medium alert, `credential_stuffing_burst`, on the primary SSO tenant.
+3. Priority 10.0. Tier 3. A low alert, `unsigned_build_artifact`, on the production build orchestrator.
+4. Priority 7.0. Tier 6. A high alert, `powershell_encoded_command`, on a marketing laptop.
+5. Priority 7.0. Tier 6. A high alert, `crypto_mining_signature`, on a dev sandbox cluster.
+6. Priority 1.0. Tier 6. An informational alert, `honeypot_first_touch`, on a honeypot.
 
-You do not need a SIEM.
+In that sample, a medium alert on the payment host outranks a high alert on a laptop.
 
----
+## What this does not prove
 
-# Part 1 — Install Python
+The inventory is synthetic. A real organization would still need owners to set business impact, dependencies, recovery needs, and data sensitivity.
 
-Google:
+A Python score is not an objective fact. It repeats the rubric and the inventory.
 
-```text
-Python download
-```
-
-Use:
-
-```text
-https://www.python.org/downloads/
-```
-
-Install Python 3.10 or newer.
-
-## Windows
-
-Open PowerShell:
-
-```powershell
-py --version
-```
-
-## macOS
-
-Open Terminal:
-
-```bash
-python3 --version
-```
-
-**PASS:** Python 3.10+ prints.
-
----
-
-# Part 2 — Get the project files
-
-## Beginner method
-
-Open:
-
-```text
-https://github.com/Emanuel-Walker/cyber-portfolio
-```
-
-Choose:
-
-```text
-Code -> Download ZIP
-```
-
-Extract it.
-
-Open:
-
-```text
-cyber-portfolio-main/03-crown-jewel-triage
-```
-
-## Developer method
-
-Optional:
-
-```bash
-git clone https://github.com/Emanuel-Walker/cyber-portfolio.git
-cd cyber-portfolio/03-crown-jewel-triage
-```
-
----
-
-# Part 3 — Open a terminal in the project
-
-## Windows
-
-Open the project folder in File Explorer.
-
-Click the address bar.
-
-Type:
-
-```text
-powershell
-```
-
-Press Enter.
-
-## macOS
-
-Open Terminal.
-
-Type:
-
-```bash
-cd 
-```
-
-Drag the project folder into Terminal.
-
-Press Enter.
-
-Verify:
-
-```bash
-pwd
-```
-
-or:
-
-```powershell
-Get-Location
-```
-
-**PASS:** the path ends in `03-crown-jewel-triage`.
-
----
-
-# Part 4 — Create an isolated environment
-
-## Windows
-
-```powershell
-py -m venv .venv
-Set-ExecutionPolicy -Scope Process Bypass
-.\.venv\Scripts\Activate.ps1
-```
-
-## macOS
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-Install PyYAML:
-
-```bash
-python -m pip install pyyaml
-```
-
-**PASS:** installation finishes without an error.
-
----
-
-# Part 5 — Look at the asset inventory
-
-Open:
-
-```text
-code/example_asset_inventory.yaml
-```
-
-Each asset has four scoring factors:
-
-- business impact
-- data sensitivity
-- blast radius
-- recovery cost
-
-Those values determine the asset tier.
-
-Open:
-
-```text
-code/models/scoring_rubric.yaml
-```
-
-That file explains how the scores map to tiers.
-
-The model is intentionally visible.
-
-A non-programmer should be able to inspect it.
-
----
-
-# Part 6 — Look at the alerts
-
-Open:
-
-```text
-code/example_alerts.jsonl
-```
-
-The file contains six synthetic alerts.
-
-Look for examples involving:
-
-```text
-prod-payment-settlement-01
-mkt-laptop-chen-l
-```
-
-The raw alert severity is not enough to determine business priority.
-
-That is what you are about to prove.
-
----
-
-# Part 7 — Score the alerts
-
-Run:
-
-```bash
-python code/crown_jewel_scorer.py \
-  --inventory code/example_asset_inventory.yaml \
-  --alerts code/example_alerts.jsonl
-```
-
-Expected:
-
-The script prints JSON results with a computed `priority_score`.
-
-**PASS:** the payment-system alert receives a much stronger priority score than a lower-value endpoint even when the raw alert severity alone would not tell the whole story.
-
----
-
-# Part 8 — Generate the analyst queue
-
-Run:
-
-```bash
-python code/run_prioritization.py \
-  --inventory code/example_asset_inventory.yaml \
-  --alerts code/example_alerts.jsonl \
-  --out queue.md
-```
-
-Open:
-
-```text
-queue.md
-```
-
-Or print it:
-
-### macOS
-
-```bash
-cat queue.md
-```
-
-### Windows PowerShell
-
-```powershell
-Get-Content queue.md
-```
-
-**PASS:** the queue is ordered by computed priority and includes playbook guidance.
-
----
-
-# Part 9 — Understand the model
-
-The asset score is built from:
-
-```text
-business impact
-+ data sensitivity
-+ blast radius
-+ recovery cost
-```
-
-Then the score maps to a tier.
-
-Some asset types may route to a more appropriate response playbook.
-
-That lets the project separate:
-
-```text
-How important is the asset?
-```
-
-from:
-
-```text
-What should the analyst do next?
-```
-
----
-
-# Part 10 — Change one factor
-
-Now prove the model is understandable.
-
-Open:
-
-```text
-code/example_asset_inventory.yaml
-```
-
-Pick one non-critical asset.
-
-Increase its:
-
-```text
-business_impact
-```
-
-by one or two points.
-
-Save the file.
-
-Run the scorer again:
-
-```bash
-python code/crown_jewel_scorer.py \
-  --inventory code/example_asset_inventory.yaml \
-  --alerts code/example_alerts.jsonl
-```
-
-Then rebuild the queue:
-
-```bash
-python code/run_prioritization.py \
-  --inventory code/example_asset_inventory.yaml \
-  --alerts code/example_alerts.jsonl \
-  --out queue.md
-```
-
-Compare the result.
-
-**PASS:** the asset's priority changes in a way you can explain.
-
-Undo your temporary change afterward.
-
----
-
-# Part 11 — Read the playbooks
-
-Open:
-
-```text
-playbooks/
-```
-
-The scorer answers:
-
-```text
-How important is this threatened asset?
-```
-
-The playbook answers:
-
-```text
-What should the analyst do?
-```
-
-That separation is intentional.
-
----
-
-# Part 12 — What this model does not know
-
-The sample inventory is synthetic.
-
-A real organization would need owners to validate:
-
-- business impact
-- dependencies
-- recovery requirements
-- data sensitivity
-- regulatory importance
-
-The model is only as useful as the inventory behind it.
-
-Do not call a score "objective" just because Python calculated it.
-
----
-
-# Common problems
-
-## `No module named yaml`
-
-Run:
-
-```bash
-python -m pip install pyyaml
-```
-
-## The terminal cannot find the input files
-
-Check your current location.
-
-You should be inside:
-
-```text
-03-crown-jewel-triage
-```
-
-## You changed the inventory and the result looks strange
-
-Open:
-
-```text
-code/models/scoring_rubric.yaml
-```
-
-Confirm the factor values stay inside the expected range.
-
----
-
-# Definition of done
-
-- [ ] Python installed
-- [ ] PyYAML installed
-- [ ] sample inventory inspected
-- [ ] six alerts scored
-- [ ] queue.md generated
-- [ ] playbook links visible
-- [ ] one asset factor changed
-- [ ] priority changed in a way you can explain
-- [ ] temporary change restored
-
-You now understand the project beyond the screenshot.
-
----
-
-## What this project proves
-
-This repository gives you an inspectable implementation, synthetic data, and a repeatable walkthrough.
-
-It does **not** turn a lab result into a production guarantee. Read the limitations in the walkthrough and inspect the implementation before reusing it elsewhere.
-
-## Key artifacts
-
-Use the folders and source files directly. Supporting Markdown is kept only when it is itself part of the project, such as ADS documents, playbooks, detection matrices, or skill definitions.
+The Grafana file does not show a live SOC dashboard. The sample queue is one run of the example data.

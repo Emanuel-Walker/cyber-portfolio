@@ -1,6 +1,6 @@
 # Maniverse: A Self-Hosted Multi-Agent AI Lab with Zero-Trust Networking
 
-**Emanuel Walker, AI cybersecurity builder**
+**AI cybersecurity builder**
 Homelab · AI Security · Linux Hardening · Zero Trust
 
 > **Status.** The home lab is built and running. The Azure cloud piece near the end is planned. It is not built yet.
