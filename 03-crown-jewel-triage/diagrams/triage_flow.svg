@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 924 384" width="924" height="384" role="img">
+<rect width="100%" height="100%" fill="#0b1016"/>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#15202b" stroke-width="1"/></pattern>
+<marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="#8ab4e8"/></marker></defs>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<line x1="269.6" y1="62.0" x2="334.4" y2="62.0" stroke="#8ab4e8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="569.6" y1="63.9" x2="634.6" y2="64.9" stroke="#8ab4e8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="762.0" y1="101.3" x2="762.0" y2="162.7" stroke="#8ab4e8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="634.6" y1="194.9" x2="569.6" y2="193.9" stroke="#8ab4e8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="334.4" y1="192.0" x2="269.6" y2="192.0" stroke="#8ab4e8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="152.0" y1="221.4" x2="152.0" y2="292.6" stroke="#8ab4e8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="269.6" y1="322.0" x2="334.4" y2="322.0" stroke="#8ab4e8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="569.6" y1="322.0" x2="634.6" y2="322.0" stroke="#8ab4e8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="32.0" y="32.0" width="240.0" height="60.0" rx="12" fill="#16324f" stroke="#6ea0dc" stroke-width="1.5"/>
+<text x="152.0" y="50.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">Alert fires in SIEM</text>
+<text x="152.0" y="66.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">(detection_name, severity,</text>
+<text x="152.0" y="82.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">asset_id)</text>
+<rect x="332.0" y="32.0" width="240.0" height="60.0" rx="12" fill="#1a3324" stroke="#7dba7a" stroke-width="1.5"/>
+<text x="452.0" y="58.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">Asset lookup</text>
+<text x="452.0" y="74.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">(by asset_id, hostname, or IP)</text>
+<rect x="632.0" y="32.0" width="260.0" height="70.0" rx="12" fill="#1a3324" stroke="#7dba7a" stroke-width="1.5"/>
+<text x="762.0" y="55.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="12">Compute tier from 4-factor score</text>
+<text x="762.0" y="70.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="12">(business_impact, data_sensitivity,</text>
+<text x="762.0" y="85.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="12">blast_radius, recovery_cost)</text>
+<rect x="632.0" y="162.0" width="260.0" height="70.0" rx="12" fill="#3a3114" stroke="#d6b656" stroke-width="1.5"/>
+<text x="762.0" y="184.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="14">Route tier by asset type</text>
+<text x="762.0" y="201.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="14">(identity -&gt; T2, build -&gt; T3,</text>
+<text x="762.0" y="218.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="14">lateral -&gt; T5, saas -&gt; T4)</text>
+<rect x="332.0" y="162.0" width="240.0" height="60.0" rx="12" fill="#3a3114" stroke="#d6b656" stroke-width="1.5"/>
+<text x="452.0" y="188.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">Priority = severity_base x</text>
+<text x="452.0" y="204.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">tier_multiplier</text>
+<rect x="32.0" y="162.0" width="240.0" height="60.0" rx="12" fill="#4a2428" stroke="#e07a76" stroke-width="1.5"/>
+<text x="152.0" y="180.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">Prioritized queue</text>
+<text x="152.0" y="196.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">(sorted by score, written to</text>
+<text x="152.0" y="212.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">markdown / SIEM)</text>
+<rect x="32.0" y="292.0" width="240.0" height="60.0" rx="12" fill="#4a2428" stroke="#e07a76" stroke-width="1.5"/>
+<text x="152.0" y="310.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">Playbook routing</text>
+<text x="152.0" y="326.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">(tier -&gt; playbook, SLA, page</text>
+<text x="152.0" y="342.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">list)</text>
+<rect x="332.0" y="292.0" width="240.0" height="60.0" rx="12" fill="#2c2438" stroke="#b79ad0" stroke-width="1.5"/>
+<text x="452.0" y="310.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">Human action</text>
+<text x="452.0" y="326.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">(ack, investigate, contain,</text>
+<text x="452.0" y="342.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">close)</text>
+<rect x="632.0" y="292.0" width="260.0" height="60.0" rx="12" fill="#2c2438" stroke="#b79ad0" stroke-width="1.5"/>
+<text x="762.0" y="310.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">Dashboard metrics</text>
+<text x="762.0" y="326.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">(MTTD, MTTR, queue, FP, SLA by</text>
+<text x="762.0" y="342.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">tier)</text>
+</svg>

@@ -19,6 +19,8 @@ The asset score uses four factors.
 - blast radius
 - recovery cost
 
+![Crown jewel asset tiers](diagrams/asset_tier_pyramid.svg)
+
 **Skills shown:** SOC strategy, risk prioritization, Python, playbooks, business context.
 
 ## What was built
@@ -58,6 +60,8 @@ The playbook answers a different question from the score. The score says how imp
 ## Evidence in the repo
 
 `examples/queue.sample.md` is a generated sample queue of six alerts. The order is the evidence.
+
+`diagrams/asset_tier_pyramid.svg` and `diagrams/triage_flow.svg` are the same diagrams as the `.drawio` files beside them, drawn for a dark page.
 
 1. Priority 40.0. Tier 1. A medium alert, `non_interactive_logon_anomaly`, on `prod-payment-settlement-01`.
 2. Priority 24.0. Tier 2. A medium alert, `credential_stuffing_burst`, on the primary SSO tenant.

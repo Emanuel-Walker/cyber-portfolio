@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1064 444" width="1064" height="444" role="img">
+<rect width="100%" height="100%" fill="#0b1016"/>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#15202b" stroke-width="1"/></pattern>
+<marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="#8ab4e8"/></marker></defs>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<line x1="240.5" y1="256.1" x2="514.0" y2="271.5" stroke="#8ab4e8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="240.5" y1="271.8" x2="514.0" y2="345.6" stroke="#8ab4e8" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="932.0" y1="201.1" x2="932.0" y2="352.6" stroke="#8ab4e8" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="552.0" y="54.0" text-anchor="middle" fill="#d5deea" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">northwind-cloud lab (us-east-1)</text>
+<rect x="32.0" y="92.0" width="420.0" height="320.0" rx="12" fill="#16324f" stroke="#6ea0dc" stroke-width="1.5"/>
+<text x="242.0" y="113.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">VPC 10.42.0.0/16</text>
+<rect x="62.0" y="152.0" width="360.0" height="200.0" rx="12" fill="#1a3324" stroke="#7dba7a" stroke-width="1.5"/>
+<text x="242.0" y="173.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">Public subnet 10.42.1.0/24</text>
+<rect x="92.0" y="212.0" width="150.0" height="80.0" rx="3" fill="#3a2a16" stroke="#e0b15a" stroke-width="1.5"/>
+<text x="167.0" y="240.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="12">EC2 t3.micro</text>
+<text x="167.0" y="255.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="12">instance profile:</text>
+<text x="167.0" y="270.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="12">data-pipeline-trust</text>
+<rect x="272.0" y="212.0" width="130.0" height="80.0" rx="3" fill="#3a3114" stroke="#d6b656" stroke-width="1.5"/>
+<text x="337.0" y="248.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="15">VPC Flow Logs</text>
+<text x="337.0" y="266.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="15">-&gt; CloudWatch</text>
+<rect x="512.0" y="112.0" width="280.0" height="100.0" rx="3" fill="#4a2428" stroke="#e07a76" stroke-width="1.5"/>
+<text x="652.0" y="135.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="12">IAM: deliberately weak</text>
+<text x="652.0" y="150.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="12">- data-pipeline role (iam:PassRole *)</text>
+<text x="652.0" y="165.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="12">- oauth-app user (excess scopes)</text>
+<text x="652.0" y="180.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="12">- cross-account-reader (weak</text>
+<text x="652.0" y="195.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="12">ExternalId)</text>
+<rect x="512.0" y="242.0" width="200.0" height="70.0" rx="3" fill="#2c2438" stroke="#b79ad0" stroke-width="1.5"/>
+<text x="612.0" y="273.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="14">S3 customer-data bucket</text>
+<text x="612.0" y="290.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="14">20 fake customer JSONs</text>
+<rect x="512.0" y="332.0" width="200.0" height="80.0" rx="3" fill="#2c2438" stroke="#b79ad0" stroke-width="1.5"/>
+<text x="612.0" y="352.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">SSM Parameter Store</text>
+<text x="612.0" y="368.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">- fake OAuth refresh</text>
+<text x="612.0" y="384.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">token</text>
+<text x="612.0" y="400.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">- predictable ExternalId</text>
+<rect x="832.0" y="112.0" width="200.0" height="90.0" rx="3" fill="#3a3114" stroke="#d6b656" stroke-width="1.5"/>
+<text x="932.0" y="135.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="15">CloudTrail</text>
+<text x="932.0" y="153.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="15">multi-region</text>
+<text x="932.0" y="171.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="15">S3 data events ON</text>
+<text x="932.0" y="189.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="15">-&gt; trail bucket</text>
+<rect x="832.0" y="232.0" width="200.0" height="90.0" rx="3" fill="#3a3114" stroke="#d6b656" stroke-width="1.5"/>
+<text x="932.0" y="264.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="14">GuardDuty detector</text>
+<text x="932.0" y="281.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="14">default + S3 Protection</text>
+<text x="932.0" y="298.5" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="14">(no Malware, no Lambda)</text>
+<rect x="832.0" y="352.0" width="200.0" height="60.0" rx="3" fill="#1a3324" stroke="#7dba7a" stroke-width="1.5"/>
+<text x="932.0" y="378.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">Athena -&gt; CloudTrail</text>
+<text x="932.0" y="394.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">5 hunting queries</text>
+</svg>

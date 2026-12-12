@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 964 404" width="964" height="404" role="img">
+<rect width="100%" height="100%" fill="#0b1016"/>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#15202b" stroke-width="1"/></pattern>
+<marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="#8ab4e8"/></marker></defs>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<text x="572.0" y="54.0" text-anchor="middle" fill="#d5deea" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Detection coverage matrix</text>
+<rect x="32.0" y="82.0" width="260.0" height="40.0" rx="3" fill="#16324f" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="162.0" y="106.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Scenario</text>
+<rect x="292.0" y="82.0" width="140.0" height="40.0" rx="3" fill="#16324f" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="362.0" y="106.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">GD default</text>
+<rect x="432.0" y="82.0" width="140.0" height="40.0" rx="3" fill="#16324f" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="502.0" y="106.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">GD all plans</text>
+<rect x="572.0" y="82.0" width="120.0" height="40.0" rx="3" fill="#16324f" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="632.0" y="106.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Athena</text>
+<rect x="692.0" y="82.0" width="120.0" height="40.0" rx="3" fill="#16324f" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="752.0" y="106.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Elastic</text>
+<rect x="812.0" y="82.0" width="120.0" height="40.0" rx="3" fill="#16324f" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="872.0" y="106.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Panther</text>
+<rect x="32.0" y="122.0" width="260.0" height="40.0" rx="3" fill="#161d27" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="162.0" y="146.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">01 OAuth token theft</text>
+<rect x="292.0" y="122.0" width="140.0" height="40.0" rx="3" fill="#4a2428" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="362.0" y="146.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">MISS</text>
+<rect x="432.0" y="122.0" width="140.0" height="40.0" rx="3" fill="#3a3114" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="502.0" y="146.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">PARTIAL</text>
+<rect x="572.0" y="122.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="632.0" y="146.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<rect x="692.0" y="122.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="752.0" y="146.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<rect x="812.0" y="122.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="872.0" y="146.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<rect x="32.0" y="162.0" width="260.0" height="40.0" rx="3" fill="#161d27" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="162.0" y="186.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">02 NHI privesc</text>
+<rect x="292.0" y="162.0" width="140.0" height="40.0" rx="3" fill="#3a3114" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="362.0" y="186.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">PARTIAL</text>
+<rect x="432.0" y="162.0" width="140.0" height="40.0" rx="3" fill="#3a3114" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="502.0" y="186.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">PARTIAL</text>
+<rect x="572.0" y="162.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="632.0" y="186.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<rect x="692.0" y="162.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="752.0" y="186.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<rect x="812.0" y="162.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="872.0" y="186.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<rect x="32.0" y="202.0" width="260.0" height="40.0" rx="3" fill="#161d27" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="162.0" y="226.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">03 Session anomaly</text>
+<rect x="292.0" y="202.0" width="140.0" height="40.0" rx="3" fill="#4a2428" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="362.0" y="226.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">MISS</text>
+<rect x="432.0" y="202.0" width="140.0" height="40.0" rx="3" fill="#3a3114" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="502.0" y="226.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">PARTIAL</text>
+<rect x="572.0" y="202.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="632.0" y="226.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<rect x="692.0" y="202.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="752.0" y="226.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<rect x="812.0" y="202.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="872.0" y="226.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<rect x="32.0" y="242.0" width="260.0" height="40.0" rx="3" fill="#161d27" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="162.0" y="266.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">04 S3 exfil</text>
+<rect x="292.0" y="242.0" width="140.0" height="40.0" rx="3" fill="#4a2428" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="362.0" y="266.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">MISS</text>
+<rect x="432.0" y="242.0" width="140.0" height="40.0" rx="3" fill="#4a2428" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="502.0" y="266.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">MISS</text>
+<rect x="572.0" y="242.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="632.0" y="266.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<rect x="692.0" y="242.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="752.0" y="266.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<rect x="812.0" y="242.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="872.0" y="266.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<rect x="32.0" y="282.0" width="260.0" height="40.0" rx="3" fill="#161d27" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="162.0" y="306.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">05 Silent IAM</text>
+<rect x="292.0" y="282.0" width="140.0" height="40.0" rx="3" fill="#4a2428" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="362.0" y="306.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">MISS</text>
+<rect x="432.0" y="282.0" width="140.0" height="40.0" rx="3" fill="#4a2428" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="502.0" y="306.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">MISS</text>
+<rect x="572.0" y="282.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="632.0" y="306.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<rect x="692.0" y="282.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="752.0" y="306.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<rect x="812.0" y="282.0" width="120.0" height="40.0" rx="3" fill="#1a3324" stroke="#8ab4e8" stroke-width="1.5"/>
+<text x="872.0" y="306.0" text-anchor="middle" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="13">CATCH</text>
+<text x="36.0" y="360.0" text-anchor="start" fill="#d5deea" font-family="Arial, Helvetica, sans-serif" font-size="14">Custom detections cover 5/5. GuardDuty with everything on covers 3/5 partially.</text>
+</svg>
