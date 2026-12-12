@@ -16,6 +16,8 @@ flowchart LR
     F --> G
 ```
 
+![AWS identity lab architecture](diagrams/lab_architecture.svg)
+
 **Skills shown:** AWS security, Terraform, IAM, CloudTrail, detection engineering, incident response.
 
 ## What was built
@@ -44,7 +46,7 @@ Detections sit beside the scenarios.
 
 `tabletop/scattered_spider_tabletop.md` is a 90-minute tabletop. It walks a stolen-identity incident hour by hour and records decision points for a small group of analysts and engineers.
 
-Diagrams: `diagrams/lab_architecture.drawio`, `diagrams/attack_scenarios.drawio`, and `diagrams/detection_coverage_matrix.drawio`.
+Diagrams: `diagrams/lab_architecture.drawio`, `diagrams/attack_scenarios.drawio`, and `diagrams/detection_coverage_matrix.drawio`. The `.svg` file beside each one is that same diagram, drawn for a dark page.
 
 ## How it works
 

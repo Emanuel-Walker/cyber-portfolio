@@ -16,6 +16,8 @@ flowchart LR
     G --> H
 ```
 
+![Hardened LLM triage architecture](diagrams/architecture.svg)
+
 **Skills shown:** applied AI security, Python, adversarial testing, schema validation, SOC workflow design.
 
 ## What was built
@@ -34,7 +36,7 @@ Four synthetic alerts live in `data/sample_alerts/`. One of them is the base ale
 
 The harness is `code/attacks/payloads.py` and `code/attacks/run_attacks.py`. The payload file defines 16 named injection families.
 
-The architecture diagram is `diagrams/architecture.drawio`.
+The architecture diagram is `diagrams/architecture.drawio`. `diagrams/architecture.svg` is that same diagram, drawn for a dark page.
 
 ## How it works
 

@@ -13,29 +13,65 @@ flowchart LR
     E --> F[Handoff]
 ```
 
+![Thirty-two skill files in four groups](diagrams/skill-flow.svg)
+
 **Skills shown:** agent design, prompt architecture, technical writing, workflow automation, tool governance.
 
 ## What was built
 
-The library in this folder has fifteen skills. Each one is a `SKILL.md` under `skills/<name>/`.
+The library in this folder has thirty-two skills. Each one is a `SKILL.md` under `skills/<name>/`.
+
+### Writing and voice
 
 | Skill | What the file is for |
 |---|---|
 | `article-writing` | Long-form writing that leads with the concrete artifact |
 | `brand-voice` | A voice profile built from local writing samples |
-| `builder-walkthrough` | A beginner build guide for a technical project |
-| `companion-context` | A companion agent split into memory, reasoning, tools, and interface |
 | `content-engine` | Drafts that stay in review and are not published by the skill |
+| `humanizer` | A rewrite that strips common AI-writing patterns |
+| `prompt-optimizer` | A tighter prompt. The skill does not run the task |
+| `voice-and-post-desk` | A confirmed voice, with drafting kept separate from permission to publish |
+| `write-like-you-getting-started` | A voice profile from real writing samples, then a draft that is not posted |
+
+### Building and shipping
+
+| Skill | What the file is for |
+|---|---|
+| `builder-walkthrough` | A beginner build guide for a technical project |
 | `docs-readability-audit` | A plain-English check of technical docs |
 | `drawio` | draw.io diagrams written as XML |
 | `file-organizer` | A proposed folder cleanup for a Windows machine |
-| `humanizer` | A rewrite that strips common AI-writing patterns |
-| `obsidian` | Vault file operations and Obsidian links |
-| `prompt-optimizer` | A tighter prompt. The skill does not run the task |
+| `plain-english-code` | Short functions, obvious names, and comments that explain why |
+| `product-build-and-release` | A check of the built file. A pass is a review, not a release |
 | `repo-onboarding-audit` | A check that a repo can be understood and changed safely |
 | `ship-learn-next` | Practice reps drawn from learning material |
-| `smart-ocr` | Text extracted from images with PaddleOCR |
+| `startup-product-playbook` | Product, writing, build, and launch help that does not invent proof |
+| `verified-visual-production` | Images that match the real source, with every asset inspected |
 | `web-ui-audit` | A review of access, mobile use, navigation, and clarity |
+
+### Research and notes
+
+| Skill | What the file is for |
+|---|---|
+| `briefing-and-edition` | A brief that leads with what needs action, from bounded sources |
+| `companion-context` | A companion agent split into memory, reasoning, tools, and interface |
+| `evidence-to-experiment` | Traceable evidence turned into a decision or one small test |
+| `obsidian` | Vault file operations and Obsidian links |
+| `second-brain-starter-getting-started` | A first local Obsidian vault, one verified step at a time |
+| `smart-ocr` | Text extracted from images with PaddleOCR |
+| `source-to-study-pack` | Originals kept, with sources made easier to retrieve |
+| `statement-reconciliation-report` | Parsed numbers matched to the printed statement totals before analysis |
+| `vault-companion` | Approved notes made easier to resume, without rearranging the vault for show |
+
+### Security and delivery
+
+| Skill | What the file is for |
+|---|---|
+| `bounded-team-delivery` | Scope, ownership, proof, and stopping rules made explicit |
+| `bug-bounty-hunter` | Support for authorized bounty work from a written scope. It is not permission to test a system |
+| `mcp-and-plugin-integration-proof` | Each layer proved, then one real result from the real client |
+| `packet-capture-analyst` | The shortest exact method for a question about a capture |
+| `single-question-security-check` | One question about an alert, using only what the source names |
 
 `skills/THIRD_PARTY_ATTRIBUTION.md` records what was adapted from other projects.
 
@@ -54,7 +90,7 @@ The attribution file says adapted work keeps the upstream license and does not i
 
 ## Evidence in the repo
 
-The evidence is the fifteen `SKILL.md` files and the attribution note. Each description above is taken from the opening of that file.
+The evidence is the thirty-two `SKILL.md` files, the attribution note, and `diagrams/skill-flow.svg`. The diagram counts those files in four groups. Each description above is taken from the opening of that file.
 
 This folder does not include a saved transcript of an agent following a skill.
 

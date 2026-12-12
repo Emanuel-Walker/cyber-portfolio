@@ -21,6 +21,8 @@ flowchart LR
     E --> F[Elastic KQL]
 ```
 
+![Detection-as-Code pipeline](diagrams/detection_pipeline.svg)
+
 **Skills shown:** detection engineering, Python, CI, Sigma, testing, technical documentation.
 
 ## What was built
@@ -57,6 +59,8 @@ The matcher in the test file reads the Sigma selections and condition. It is a s
 ## Evidence in the repo
 
 The evidence is the two rules, the two strategy files, the synthetic events, the test file, the workflow file, and the converter.
+
+`diagrams/detection_pipeline.svg` is the same diagram as `diagrams/detection_pipeline.drawio`, drawn for a dark page.
 
 The test file states the three gates in its header. The workflow file shows the same gates as job steps. This folder does not include a saved test log with a pass count.
 

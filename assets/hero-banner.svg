@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Cyber Portfolio</title>
+  <desc id="heroDesc">@learnfrommanny. Cybersecurity, AI Security, Detection Engineering, and Agent Systems.</desc>
+  <rect width="1280" height="420" fill="#070b10"/>
+  <defs>
+    <pattern id="heroGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 H0 V40" fill="none" stroke="#14202c" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="heroGlow" cx="78%" cy="42%" r="42%">
+      <stop offset="0" stop-color="#1a3d66" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#070b10" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="420" fill="url(#heroGrid)"/>
+  <rect width="1280" height="420" fill="url(#heroGlow)"/>
+  <path d="M48 48 H120 M48 48 V120" fill="none" stroke="#8ab9ff" stroke-width="1.5"/>
+  <path d="M1232 372 H1160 M1232 372 V300" fill="none" stroke="#8ab9ff" stroke-width="1.5" opacity="0.75"/>
+  <rect x="0" y="0" width="4" height="420" fill="#8ab9ff"/>
+  <g fill="none" stroke="#6ea0dc" stroke-width="1.4">
+    <path d="M1040 110 L1140 78 L1230 128 L1168 206 L1068 188 Z" opacity="0.85"/>
+    <path d="M1140 78 L1168 206" opacity="0.45"/>
+    <path d="M1040 110 L1068 188" opacity="0.45"/>
+    <path d="M1096 246 L1168 206 L1230 240" opacity="0.7"/>
+  </g>
+  <g fill="#8ab9ff">
+    <circle cx="1040" cy="110" r="5"/>
+    <circle cx="1140" cy="78" r="5"/>
+    <circle cx="1230" cy="128" r="5"/>
+    <circle cx="1168" cy="206" r="5"/>
+    <circle cx="1068" cy="188" r="5"/>
+    <circle cx="1096" cy="246" r="4"/>
+    <circle cx="1230" cy="240" r="4"/>
+  </g>
+  <text x="72" y="148" fill="#8ab9ff" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3.2">PUBLIC PORTFOLIO</text>
+  <text x="72" y="214" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700">Cyber Portfolio</text>
+  <path d="M72 242 H420" stroke="#8ab9ff" stroke-width="2"/>
+  <text x="72" y="286" fill="#c5d4e8" font-family="Arial, Helvetica, sans-serif" font-size="18">@learnfrommanny | Cybersecurity · AI Security · Detection Engineering · Agent Systems</text>
+  <text x="72" y="338" fill="#8ea0b8" font-family="Arial, Helvetica, sans-serif" font-size="15">View only. Finished work, screenshots, and the limits of each project.</text>
+</svg>

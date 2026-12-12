@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-labelledby="skillTitle skillDesc">
+  <title id="skillTitle">Thirty-two agent skills</title>
+  <desc id="skillDesc">Four groups of skill files: writing, building, research, and security.</desc>
+  <rect width="1200" height="460" fill="#0b1016"/>
+  <defs>
+    <pattern id="skillGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#15202b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="460" fill="url(#skillGrid)"/>
+  <text x="40" y="52" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">32 agent skills</text>
+  <text x="40" y="80" fill="#9fb0c6" font-family="Arial, Helvetica, sans-serif" font-size="15">Each file is one scoped job under skills/</text>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <rect x="40" y="118" width="260" height="150" rx="12" fill="#16324f" stroke="#6ea0dc"/>
+    <text x="170" y="168" fill="#8ab9ff" font-size="28" font-weight="700">7</text>
+    <text x="170" y="198" fill="#f4f7fb" font-size="16" font-weight="700">Writing and voice</text>
+    <text x="170" y="224" fill="#c5d4e8" font-size="13">Drafts, voice, and prompts</text>
+    <rect x="326" y="118" width="260" height="150" rx="12" fill="#1a3324" stroke="#7dba7a"/>
+    <text x="456" y="168" fill="#9ed39a" font-size="28" font-weight="700">11</text>
+    <text x="456" y="198" fill="#f4f7fb" font-size="16" font-weight="700">Building and shipping</text>
+    <text x="456" y="224" fill="#c5d4e8" font-size="13">Docs, UI, repos, and release</text>
+    <rect x="612" y="118" width="270" height="150" rx="12" fill="#2c2438" stroke="#b79ad0"/>
+    <text x="747" y="168" fill="#d2b8e6" font-size="28" font-weight="700">9</text>
+    <text x="747" y="198" fill="#f4f7fb" font-size="16" font-weight="700">Research and notes</text>
+    <text x="747" y="224" fill="#c5d4e8" font-size="13">Vault, sources, and briefs</text>
+    <rect x="908" y="118" width="252" height="150" rx="12" fill="#4a2428" stroke="#e07a76"/>
+    <text x="1034" y="168" fill="#f0b4b0" font-size="28" font-weight="700">5</text>
+    <text x="1034" y="198" fill="#f4f7fb" font-size="16" font-weight="700">Security and delivery</text>
+    <text x="1034" y="224" fill="#c5d4e8" font-size="13">Scope, proof, and one question</text>
+  </g>
+  <g fill="none" stroke="#8ab4e8" stroke-width="1.6">
+    <path d="M150 340 H300"/>
+    <path d="M430 340 H580"/>
+    <path d="M710 340 H860"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#f4f7fb">
+    <rect x="40" y="312" width="150" height="56" rx="8" fill="#161d27" stroke="#3d4d63"/>
+    <text x="115" y="345">Task</text>
+    <rect x="300" y="312" width="150" height="56" rx="8" fill="#161d27" stroke="#3d4d63"/>
+    <text x="375" y="345">Skill trigger</text>
+    <rect x="580" y="312" width="150" height="56" rx="8" fill="#161d27" stroke="#3d4d63"/>
+    <text x="655" y="345">SKILL.md</text>
+    <rect x="860" y="312" width="150" height="56" rx="8" fill="#161d27" stroke="#3d4d63"/>
+    <text x="935" y="345">Quality check</text>
+  </g>
+  <text x="40" y="420" fill="#8ea0b8" font-family="Arial, Helvetica, sans-serif" font-size="14">The counts are the skill files in this folder. A file is not a measured agent result.</text>
+</svg>

@@ -10,9 +10,9 @@ README.md
 
 ## Purpose
 
-This repository is a public portfolio of completed cybersecurity, cloud, AI, and knowledge-system projects. Project 7 is a write-up of a live home lab. Its code is private, so its claims rest on screenshots and a written account.
+This repository is a public portfolio of cybersecurity, cloud, AI, and knowledge-system projects. Projects 7 and 8 are screenshot write-ups. Their source is not in this repo, so claims beyond the images rest on the written account.
 
-Do not mix private R&D into the public portfolio.
+Do not mix private R&D into the public portfolio. The unfinished home lab stays private until that work is done and intentionally published.
 
 A project belongs here only when the artifact exists and the claim can be demonstrated from the repository.
 
@@ -25,26 +25,28 @@ A project belongs here only when the artifact exists and the claim can be demons
 04-identity-cloud-ir/
 05-ai-agent-skills/
 06-obsidian-second-brain/
-07-maniverse-ai-lab/
+07-neuply/
+08-pip/
 website/
 ```
 
 ## Documentation rule
 
-Every project should answer:
+Every public project page should answer:
 
 1. What problem does this solve?
 2. What did Manny Walker build?
-3. What can a reader run right now?
-4. What should happen when it works?
+3. What evidence is already in the repo?
+4. What should a reader see in that evidence?
 5. What does the project not prove?
 
 Prefer:
 - plain English before jargon
-- copy-paste commands
-- one primary action per numbered step
-- PASS / STOP checks
-- explicit cost and safety warnings
+- one claim tied to a file that exists
+- explicit limits
+- explicit cost and safety warnings where a lab example could create charges
+
+Do not add install, clone, fork, or setup guides to public pages.
 
 ## Claim rule
 
@@ -72,9 +74,9 @@ The public Second Brain is:
 - ADHD-friendly usage rules
 - companion-memory patterns
 
-Project 7 is a write-up only. Its Azure section is planned and must stay labeled as planned until real screenshots exist. Never add results, counts or screenshots for work that has not been done. The write-up also leaves out the voice robot because it is not built.
+Projects 7 and 8 are screenshot write-ups. Do not add source, test logs, or results that are not in the folder. Never add results, counts, or screenshots for work that has not been done.
 
-Private Muse hardware, StackChan, Raspberry Pi gadget bridges, projection mapping, and unfinished experiments do not belong here until they are independently built, tested, and intentionally published.
+Private Muse hardware, StackChan, Raspberry Pi gadget bridges, projection mapping, the unfinished home lab, and other unfinished experiments do not belong here until they are independently built, tested, and intentionally published.
 
 ## Project 5 skills
 
